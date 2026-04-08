@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Churn Case Study | Yuhao Li</title>
+  <meta name="theme-color" content="#da6f47">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="case-shell">
+    <a class="case-back" href="../index.html#projects">← Back to portfolio</a>
+
+    <section class="case-hero">
+      <div class="panel">
+        <p class="eyebrow">Group Project Case Study</p>
+        <h1 class="case-title">Customer Churn Prediction with a Hybrid Stacking Ensemble</h1>
+        <p class="case-intro">
+          This project reframed churn prediction as a decision-support problem, not just a classification exercise.
+          The pipeline combined structured preprocessing, feature engineering, hybrid stacking, threshold analysis,
+          and SHAP-based explainability to support both predictive quality and business interpretation.
+        </p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>0.847</strong><span>ROC-AUC</span></div>
+          <div class="case-metric"><strong>0.633</strong><span>F1-score</span></div>
+          <div class="case-metric"><strong>$38.2K</strong><span>Modeled net benefit</span></div>
+        </div>
+      </div>
+
+      <div class="panel case-media">
+        <img src="../assets/projects/churn-shap-summary.png" alt="SHAP summary chart for customer churn model">
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <article class="panel case-section">
+        <h2>Problem</h2>
+        <p>
+          The goal was to identify customers with high churn risk early enough that retention campaigns could be
+          prioritized instead of applied broadly and inefficiently.
+        </p>
+        <p>
+          A strong solution needed to balance recall for at-risk customers with precision, interpretability, and
+          business realism.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Data</h2>
+        <p>
+          The project used the IBM Telco Customer Churn benchmark dataset with 7,043 customer records, 21 raw
+          variables, and an imbalanced churn rate of about 26.5%.
+        </p>
+        <ul class="case-list">
+          <li>Demographics, contract type, services, payment method, and billing variables</li>
+          <li>Missing-value handling for `TotalCharges` and removal of `customerID`</li>
+          <li>Held-out test set size: 1,409 customers</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Approach</h2>
+        <ul class="case-list">
+          <li>Built a preprocessing pipeline covering encoding, scaling, and data cleanup.</li>
+          <li>Added feature engineering for domain signals such as contract and charge-related behavior.</li>
+          <li>Used Optuna-based tuning for XGBoost, CatBoost, and LightGBM.</li>
+          <li>Combined multiple learners through a hybrid stacking design with calibration and threshold search.</li>
+          <li>Used SHAP to explain global feature importance and local prediction behavior.</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Outcome</h2>
+        <ul class="case-list">
+          <li>Accuracy: 0.770</li>
+          <li>Precision: 0.549</li>
+          <li>Recall: 0.746</li>
+          <li>F1-score: 0.633</li>
+          <li>ROC-AUC: 0.847</li>
+        </ul>
+        <p>
+          With the validation-selected threshold, the portfolio write-up estimated a positive modeled net benefit of
+          $38,200, which helped connect the ML results to practical retention planning.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>My Contribution</h2>
+        <p>
+          In this portfolio version, I emphasized the parts most relevant to internship applications: pipeline
+          structure, metric trade-offs, threshold selection, and business-facing interpretation of the model results.
+        </p>
+        <p>
+          I also reframed the project from “we trained several models” into a clearer case-study narrative about
+          why the final solution is useful and how to explain it to stakeholders.
+        </p>
+      </article>
+
+      <article class="panel case-section case-media">
+        <h2>Explainability Sample</h2>
+        <img src="../assets/projects/churn-waterfall.png" alt="Waterfall explanation chart for a churn prediction sample">
+        <p>
+          A local prediction explanation was included to show that the model output can be interpreted at customer
+          level, not only through global rankings.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

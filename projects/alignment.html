@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Alignment Case Study | Yuhao Li</title>
+  <meta name="description" content="Case study of Yuhao Li's parameter-efficient fine-tuning and LLM alignment system using LoRA, QLoRA, DPO-family methods, and vLLM deployment.">
+  <meta name="theme-color" content="#da6f47">
+  <meta property="og:title" content="LLM Alignment Case Study | Yuhao Li">
+  <meta property="og:description" content="PEFT, alignment benchmarking, quantized training, and deployment-aware evaluation.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="../social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="case-shell">
+    <a class="case-back" href="../index.html#projects">← Back to portfolio</a>
+
+    <section class="case-hero">
+      <div class="panel">
+        <p class="eyebrow">Solo Project</p>
+        <p class="muted">Time: 2025 - 2026</p>
+        <h1 class="case-title">LLM Parameter-Efficient Fine-Tuning &amp; Alignment System</h1>
+        <p class="case-intro">
+          This project unified multiple PEFT and preference optimization strategies into one comparison-ready system
+          that could support both efficient training and deployment-aware evaluation.
+        </p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>24GB → 8GB</strong><span>VRAM requirement</span></div>
+          <div class="case-metric"><strong>PEFT</strong><span>LoRA / DoRA / QLoRA</span></div>
+          <div class="case-metric"><strong>Alignment</strong><span>DPO-family comparison</span></div>
+        </div>
+      </div>
+
+      <div class="panel case-section">
+        <h2>Tech Stack</h2>
+        <ul class="case-list">
+          <li>PyTorch</li>
+          <li>Transformers</li>
+          <li>PEFT</li>
+          <li>TRL</li>
+          <li>bitsandbytes</li>
+          <li>DeepSpeed</li>
+          <li>vLLM</li>
+          <li>Docker</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <article class="panel case-section">
+        <h2>Problem</h2>
+        <p>
+          Large-model experimentation is often fragmented across separate scripts and inconsistent evaluation setups.
+          The goal here was to build one unified framework that could support parameter-efficient fine-tuning,
+          preference alignment, and comparable benchmarking.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Data</h2>
+        <p>
+          The framework was built for instruction-following and preference-style training and comparison, paired with
+          benchmark evaluation instead of relying on one-off anecdotal testing.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Approach</h2>
+        <ul class="case-list">
+          <li>Unified LoRA, DoRA, and QLoRA under one PEFT experimentation workflow.</li>
+          <li>Integrated DPO, SimPO, ORPO, and KTO for systematic preference alignment comparison.</li>
+          <li>Added benchmark support with MMLU and MT-Bench.</li>
+          <li>Connected training outputs to vLLM and Dockerized inference deployment.</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Outcome</h2>
+        <p>
+          The system achieved 4-bit QLoRA quantized training, reducing VRAM demand from 24GB to 8GB while preserving
+          the ability to run benchmark-centered evaluation and deployment workflows.
+        </p>
+        <p>
+          It demonstrates not just tuning knowledge, but also resource-awareness and full lifecycle thinking from
+          experimentation through inference deployment.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>My Contribution</h2>
+        <p>
+          I built the unified PEFT framework, integrated alignment strategies, set up the benchmark workflow, and
+          connected the system to inference-serving infrastructure.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Why It Matters</h2>
+        <p>
+          This project is highly aligned with AI algorithm roles because it combines model adaptation, preference
+          alignment, evaluation rigor, and deployment constraints in one coherent system.
+        </p>
+      </article>
+    </section>
+
+    <section class="panel case-footer">
+      <div class="case-footer-head">
+        <p class="eyebrow">Next Step</p>
+        <h2>See how this connects to the rest of the portfolio</h2>
+        <p>
+          This case study sits alongside the RAG system, industrial ML internship work, and bilingual resume package
+          on the main portfolio site.
+        </p>
+      </div>
+
+      <div class="case-actions">
+        <a class="button" href="../index.html#projects">Back to All Projects</a>
+        <a class="button button-secondary" href="../index.html#resume">Open Resume</a>
+        <a class="button button-secondary" href="../index.html#contact">Contact Me</a>
+      </div>
+
+      <div class="case-related">
+        <a href="rag.html">
+          <span>Next: Agentic RAG System</span>
+          <small>Hybrid retrieval, LangGraph orchestration, and hallucination reduction.</small>
+        </a>
+        <a href="anomaly.html">
+          <span>Also See: Industrial Anomaly Detection</span>
+          <small>Real-world noisy data, QA workflow gains, and operational impact.</small>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

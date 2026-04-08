@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clustering Case Study | Yuhao Li</title>
+  <meta name="theme-color" content="#da6f47">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="case-shell">
+    <a class="case-back" href="../index.html#projects">← Back to portfolio</a>
+
+    <section class="case-hero">
+      <div class="panel">
+        <p class="eyebrow">Analytics Case Study</p>
+        <h1 class="case-title">Stock Movement Clustering with K-Means</h1>
+        <p class="case-intro">
+          This project applied unsupervised learning to group companies by one-year stock movement behavior rather
+          than starting from predefined industry labels. It demonstrates exploratory analysis, clustering logic, and
+          business interpretation under limited supervision.
+        </p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>40+</strong><span>Companies</span></div>
+          <div class="case-metric"><strong>10</strong><span>Clusters</span></div>
+          <div class="case-metric"><strong>1 Year</strong><span>Movement window</span></div>
+        </div>
+      </div>
+
+      <div class="panel case-section">
+        <h2>Core Idea</h2>
+        <p>
+          Instead of predicting a label, the workflow tried to surface hidden similarity across companies by using
+          daily open-close movement patterns as features.
+        </p>
+        <ul class="case-list">
+          <li>Movement = closing price minus opening price each day</li>
+          <li>Normalized company movement vectors</li>
+          <li>PCA used for 2D interpretation of cluster structure</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <article class="panel case-section">
+        <h2>Problem</h2>
+        <p>
+          The question was whether companies with similar market behavior could be grouped algorithmically, even when
+          those relationships were not obvious from sector labels alone.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Data</h2>
+        <p>
+          The notebook used Yahoo Finance data for more than 40 companies across technology, banking, consumer,
+          industrial, and energy segments.
+        </p>
+        <p>
+          Each company was represented by a one-year sequence of daily movement values, producing a comparable
+          time-series-style feature vector.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Approach</h2>
+        <ul class="case-list">
+          <li>Collected open and close prices for each company over a one-year period.</li>
+          <li>Converted prices into daily movement values.</li>
+          <li>Applied normalization before k-means clustering.</li>
+          <li>Used PCA to visualize cluster shape and interpret the grouping structure.</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Outcome</h2>
+        <p>
+          The resulting clusters grouped several banks together, several technology names together, and multiple
+          consumer brands together, which showed that unsupervised learning could recover interpretable structure from
+          pure price movement patterns.
+        </p>
+        <p>
+          Even where clusters were imperfect, the project remained useful because it highlighted a clear workflow for
+          exploratory segmentation and business discussion.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>My Contribution</h2>
+        <p>
+          I worked through the full notebook logic, from data preparation to cluster interpretation, and reframed it
+          here as an internship-relevant analytics story about segmentation and pattern discovery.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Why It Matters</h2>
+        <p>
+          This project complements the two supervised-learning examples in the portfolio by showing that I can also
+          approach open-ended, weakly supervised problems where the job is to discover structure and explain it
+          clearly.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

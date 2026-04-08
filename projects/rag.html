@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic RAG Case Study | Yuhao Li</title>
+  <meta name="description" content="Case study of Yuhao Li's Agentic RAG system using hybrid retrieval, LangGraph orchestration, and reliability-focused evaluation.">
+  <meta name="theme-color" content="#da6f47">
+  <meta property="og:title" content="Agentic RAG Case Study | Yuhao Li">
+  <meta property="og:description" content="Hybrid retrieval, multi-agent reasoning, and measurable hallucination reduction.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="../social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="case-shell">
+    <a class="case-back" href="../index.html#projects">← Back to portfolio</a>
+
+    <section class="case-hero">
+      <div class="panel">
+        <p class="eyebrow">Solo Project</p>
+        <p class="muted">Time: 2025 - 2026</p>
+        <h1 class="case-title">Agentic RAG Intelligent Q&amp;A System</h1>
+        <p class="case-intro">
+          This project focused on improving answer quality for long and complex knowledge tasks by combining hybrid
+          retrieval, graph-enhanced evidence access, and a multi-agent reasoning loop with verification-aware evaluation.
+        </p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>18.7 → 6.2</strong><span>Hallucination rate</span></div>
+          <div class="case-metric"><strong>0.71 → 0.89</strong><span>Ragas Faithfulness</span></div>
+          <div class="case-metric"><strong>-9.3pp</strong><span>Logical fallacy rate</span></div>
+        </div>
+      </div>
+
+      <div class="panel case-section">
+        <h2>Tech Stack</h2>
+        <ul class="case-list">
+          <li>Python</li>
+          <li>LangChain / LangGraph</li>
+          <li>FAISS</li>
+          <li>BM25</li>
+          <li>NetworkX / GraphRAG-style graph logic</li>
+          <li>Gradio</li>
+          <li>Tongyi Qianwen / OpenAI API</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <article class="panel case-section">
+        <h2>Problem</h2>
+        <p>
+          Single-modality retrieval pipelines often fail when documents are long, terminology is specialized, and the
+          task requires evidence across multiple related statements. The system was designed to make retrieval and
+          reasoning more reliable and less hallucination-prone.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Data</h2>
+        <p>
+          The system was built around knowledge sources that could be retrieved lexically, semantically, and through
+          graph-style evidence relationships. The important design choice was not one dataset format, but the ability
+          to support multi-hop retrieval and traceable evidence chains.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Approach</h2>
+        <ul class="case-list">
+          <li>Built a hybrid retrieval path using BM25 + FAISS + GraphRAG-style graph traversal.</li>
+          <li>Designed a Retriever / Reasoner / Critic / Refiner multi-agent workflow with LangGraph.</li>
+          <li>Added a plan-execute-reflect loop instead of a single-pass generation strategy.</li>
+          <li>Used four-dimensional evaluation plus claim-level NLI cross-checking to reduce unsupported output.</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Outcome</h2>
+        <p>
+          The final system reduced hallucination rate from 18.7% to 6.2%, lowered logical fallacy rate by 9.3
+          percentage points, and improved Ragas Faithfulness from 0.71 to 0.89.
+        </p>
+        <p>
+          For portfolio purposes, this project demonstrates retrieval design, evaluation discipline, and the ability
+          to reason about reliability rather than treating generation quality as subjective.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>My Contribution</h2>
+        <p>
+          I independently built the retrieval architecture, agent orchestration, verification strategy, and
+          measurement framework. This is the project that most clearly represents my current Applied AI direction.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Why It Matters</h2>
+        <p>
+          This project is especially relevant for AI algorithm or applied AI roles because it shows system design
+          across retrieval, orchestration, evaluation, and reliability control instead of just prompt writing.
+        </p>
+      </article>
+    </section>
+
+    <section class="panel case-footer">
+      <div class="case-footer-head">
+        <p class="eyebrow">Next Step</p>
+        <h2>Explore the broader portfolio</h2>
+        <p>
+          The main site also includes the alignment system, industrial anomaly detection work, bilingual resumes,
+          and direct contact details if you want the bigger application picture.
+        </p>
+      </div>
+
+      <div class="case-actions">
+        <a class="button" href="../index.html#projects">Back to All Projects</a>
+        <a class="button button-secondary" href="../index.html#resume">Open Resume</a>
+        <a class="button button-secondary" href="../index.html#contact">Contact Me</a>
+      </div>
+
+      <div class="case-related">
+        <a href="alignment.html">
+          <span>Next: LLM Alignment System</span>
+          <small>PEFT, preference optimization, and deployment-aware evaluation.</small>
+        </a>
+        <a href="anomaly.html">
+          <span>Also See: Industrial Anomaly Detection</span>
+          <small>Internship-backed ML work with measurable process impact.</small>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

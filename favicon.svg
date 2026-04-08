@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="LYH portfolio icon">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#da6f47"/>
+      <stop offset="100%" stop-color="#d0a24f"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#122235"/>
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#g)"/>
+  <path d="M34 34h14v46h25v14H34V34Zm45 0h15v22l15-22h17L109 59l18 35h-17l-11-22-5 7v15H79V34Z" fill="#fff"/>
+</svg>

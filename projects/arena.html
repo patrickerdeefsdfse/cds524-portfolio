@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arena Survivor Case Study | Yuhao Li</title>
+  <meta name="description" content="Case study of Yuhao Li's Arena Survivor reinforcement learning project using tabular Q-learning, reward shaping, and custom environment design.">
+  <meta name="theme-color" content="#da6f47">
+  <meta property="og:title" content="Arena Survivor Case Study | Yuhao Li">
+  <meta property="og:description" content="Custom RL environment design, Q-learning, reward shaping, and measurable policy improvement.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="../social-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <main class="case-shell">
+    <a class="case-back" href="../index.html#projects">← Back to portfolio</a>
+
+    <section class="case-hero">
+      <div class="panel">
+        <p class="eyebrow">Individual Project Case Study</p>
+        <p class="muted">Time: 2026 | CDS524 Assignment 1</p>
+        <h1 class="case-title">Arena Survivor: Cyberpunk Q-Learning Game Agent</h1>
+        <p class="case-intro">
+          This project was designed to show that even without deep networks, a carefully engineered RL setup can
+          produce strong agent behavior when the environment, state abstraction, and reward design are all aligned.
+        </p>
+        <div class="case-metrics">
+          <div class="case-metric"><strong>20K</strong><span>Training episodes</span></div>
+          <div class="case-metric"><strong>99%</strong><span>Survival rate</span></div>
+          <div class="case-metric"><strong>+477</strong><span>Reward vs random baseline</span></div>
+        </div>
+      </div>
+
+      <div class="panel case-media">
+        <img src="../assets/projects/arena-training-curves.png" alt="Training curves for Arena Survivor Q-learning project">
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <article class="panel case-section">
+        <h2>Problem</h2>
+        <p>
+          The assignment required a game environment where an agent could learn useful behavior through Q-learning.
+          I intentionally chose an action-style combat setting because it is more dynamic and more challenging than a
+          static grid-world exercise.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Data / State Design</h2>
+        <p>
+          Instead of using a traditional labeled dataset, the agent learned from environment interaction across
+          repeated episodes. The core design challenge was to compress the tactical situation into a feasible state
+          representation for tabular Q-learning.
+        </p>
+        <ul class="case-list">
+          <li>6-component tactical state tuple</li>
+          <li>7,776 theoretical states</li>
+          <li>10 discrete actions</li>
+          <li>Relative enemy direction, distance, health, and wall awareness</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Approach</h2>
+        <ul class="case-list">
+          <li>Implemented tabular Q-learning with epsilon-greedy exploration.</li>
+          <li>Designed health-aware reward shaping for attack-versus-retreat behavior.</li>
+          <li>Built both GUI mode and faster headless training mode.</li>
+          <li>Added fixed-seed evaluation against a random-policy baseline.</li>
+          <li>Used a Pygame interface to expose state, rewards, actions, and progress during training.</li>
+        </ul>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Outcome</h2>
+        <ul class="case-list">
+          <li>Mean reward: 392.22</li>
+          <li>Mean kills per episode: 20.70</li>
+          <li>Mean steps survived: 298.72 / 300</li>
+          <li>Survival rate: 99%</li>
+          <li>Random baseline mean reward: -84.85</li>
+        </ul>
+        <p>
+          The large gap to the random baseline showed that the final policy captured meaningful tactical behavior
+          rather than surviving by luck.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>My Contribution</h2>
+        <p>
+          I designed the environment, enemy rules, state abstraction, reward function, training logic, evaluation
+          scripts, and the UI used to visualize decisions and feedback.
+        </p>
+        <p>
+          This is the project in the portfolio that most clearly demonstrates ownership of a problem end-to-end.
+        </p>
+      </article>
+
+      <article class="panel case-section">
+        <h2>Why It Matters</h2>
+        <p>
+          For internship applications, this project shows more than just RL knowledge. It demonstrates experiment
+          design, practical trade-off decisions, debugging discipline, evaluation thinking, and the ability to turn a
+          vague assignment into a working system with measurable performance.
+        </p>
+      </article>
+    </section>
+
+    <section class="panel case-footer">
+      <div class="case-footer-head">
+        <p class="eyebrow">Next Step</p>
+        <h2>Return to the main portfolio for the full picture</h2>
+        <p>
+          Beyond this RL assignment, the portfolio also shows LLM systems work, industrial anomaly detection, resume
+          materials, and direct application contact details.
+        </p>
+      </div>
+
+      <div class="case-actions">
+        <a class="button" href="../index.html#projects">Back to All Projects</a>
+        <a class="button button-secondary" href="../index.html#resume">Open Resume</a>
+        <a class="button button-secondary" href="../index.html#contact">Contact Me</a>
+      </div>
+
+      <div class="case-related">
+        <a href="anomaly.html">
+          <span>Next: Industrial Anomaly Detection</span>
+          <small>Production-minded ML work with real operational gains.</small>
+        </a>
+        <a href="rag.html">
+          <span>Also See: Agentic RAG System</span>
+          <small>Applied AI system design with evaluation and reliability focus.</small>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
